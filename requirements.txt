@@ -1,0 +1,7 @@
+numpy # numerical python
+pandas # data manipulations
+scikit-learn
+openai # specific EDA process
+groq
+seaborn
+dotenv
